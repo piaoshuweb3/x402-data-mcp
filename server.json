@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.piaoshuweb3/x402-data-mcp",
+  "title": "x402 Crypto Data API",
+  "description": "Pay-per-call crypto market data for agents: prices, Fear & Greed, headlines. USDC on Base.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/piaoshuweb3/x402-data-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://186-244-245-80.sslip.io/x402/mcp/"
+    }
+  ]
+}
