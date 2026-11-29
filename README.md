@@ -16,6 +16,7 @@ An MCP (Model Context Protocol) server that exposes an **x402 pay-per-call crypt
 | `crypto_snapshot` | 0.001 USDC | BTC/ETH/SOL/BNB/BASE spot + 24h change |
 | `crypto_fear_greed` | 0.001 USDC | Crypto Fear & Greed index |
 | `crypto_news` | 0.002 USDC | Up to 12 crypto headlines from the last 24h |
+| `market_brief` | 0.003 USDC | One call: prices + Fear & Greed + headlines (aggregated) |
 
 ## How payment works
 
