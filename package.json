@@ -1,0 +1,12 @@
+{
+  "name": "@piaoshuweb3/x402-data-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for an x402 pay-per-call crypto data API (USDC on Base, no API key).",
+  "type": "module",
+  "bin": { "x402-data-mcp": "server.mjs" },
+  "main": "server.mjs",
+  "files": ["server.mjs", "README.md"],
+  "engines": { "node": ">=18" },
+  "keywords": ["mcp", "x402", "usdc", "base", "crypto", "agent", "payments"],
+  "license": "MIT"
+}
