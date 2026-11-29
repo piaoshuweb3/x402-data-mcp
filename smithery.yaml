@@ -1,0 +1,11 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      x402Base:
+        type: string
+        description: Base URL of the x402 data API
+        default: http://186.244.245.80/x402
+  commandFunction: |-
+    (config) => ({ command: 'node', args: ['server.mjs'], env: { X402_BASE: config.x402Base || 'http://186.244.245.80/x402' } })
