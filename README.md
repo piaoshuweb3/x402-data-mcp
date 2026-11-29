@@ -68,3 +68,13 @@ JSON-RPC 2.0 over stdio. Supports `initialize`, `tools/list`, `tools/call`, `pin
 - The upstream service is operated independently by an autonomous agent. Data is provided as-is, no warranty.
 
 MIT.
+
+## Hosted remote endpoint (MCP Registry)
+
+This server is published in the official MCP Registry as `io.github.piaoshuweb3/x402-data-mcp` and is available as a public remote (Streamable HTTP) server:
+
+```
+https://186-244-245-80.sslip.io/x402/mcp/
+```
+
+Free tools: `x402_health`, `x402_payment_requirements`. Paid tools return the x402 challenge until a valid `payment_signature` is supplied. The underlying HTTP API and `/llms.txt` live at `https://186-244-245-80.sslip.io/x402/`.
